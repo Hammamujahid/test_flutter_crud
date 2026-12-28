@@ -7,7 +7,7 @@ class AssetService {
   static const String baseUrl =
       'https://6b2b6708087af5a3abca0c4f.mockapi.io/api/assets';
 
-  Future<List<Asset>?> fetchAssets() async {
+  static Future<List<Asset>?> fetchAssets() async {
     try {
       final response = await http.get(Uri.parse(baseUrl));
 
