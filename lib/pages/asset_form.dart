@@ -8,6 +8,12 @@ class AssetForm extends StatefulWidget {
 }
 
 class _AssetFormState extends State<AssetForm> {
+  final nameController = TextEditingController();
+  final stockController = TextEditingController();
+  String? selectedCategory;
+
+  
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
